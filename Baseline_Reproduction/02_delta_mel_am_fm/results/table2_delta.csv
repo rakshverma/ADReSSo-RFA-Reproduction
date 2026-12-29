@@ -1,0 +1,17 @@
+input,head,fold_weights,acc_mean,acc_std,f1w_mean,f1w_std,acc_per_seed_1_3_4
+DELTA,paper_fc,as_coded,65.71,1.17,63.77,1.64,67.14 / 64.29 / 65.71
+DELTA,paper_fc,best_epoch_copy,70.95,2.69,69.84,3.75,72.86 / 72.86 / 67.14
+DELTA,notebook_mlp,as_coded,71.43,5.08,70.29,6.30,75.71 / 64.29 / 74.29
+DELTA,notebook_mlp,best_epoch_copy,66.19,8.75,63.25,10.80,78.57 / 60.0 / 60.0
+MEL,paper_fc,as_coded,66.19,1.35,64.37,1.68,67.14 / 67.14 / 64.29
+MEL,paper_fc,best_epoch_copy,72.38,2.94,71.89,3.24,75.71 / 72.86 / 68.57
+MEL,notebook_mlp,as_coded,75.24,2.43,74.88,2.68,78.57 / 74.29 / 72.86
+MEL,notebook_mlp,best_epoch_copy,72.86,5.35,71.98,6.41,78.57 / 74.29 / 65.71
+AM,paper_fc,as_coded,70.95,1.78,70.52,1.94,72.86 / 71.43 / 68.57
+AM,paper_fc,best_epoch_copy,71.90,1.78,71.61,1.84,70.0 / 71.43 / 74.29
+AM,notebook_mlp,as_coded,75.71,1.17,75.58,1.18,75.71 / 77.14 / 74.29
+AM,notebook_mlp,best_epoch_copy,74.29,2.02,73.88,2.26,77.14 / 72.86 / 72.86
+FM,paper_fc,as_coded,63.81,2.43,60.75,3.16,67.14 / 61.43 / 62.86
+FM,paper_fc,best_epoch_copy,66.19,2.43,65.14,2.86,68.57 / 67.14 / 62.86
+FM,notebook_mlp,as_coded,74.29,3.50,73.84,3.79,78.57 / 70.0 / 74.29
+FM,notebook_mlp,best_epoch_copy,66.67,5.39,63.66,7.00,62.86 / 62.86 / 74.29
