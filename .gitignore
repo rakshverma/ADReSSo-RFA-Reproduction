@@ -1,0 +1,11 @@
+# data and large artifacts are never committed
+*.wav
+*.npz
+*.npy
+*.zip
+ADReSSo21/
+Org_Data_Adresso/
+.mcp.json
+.env
+__pycache__/
+.DS_Store
